@@ -31,6 +31,7 @@ OMP_NUM_THREADS=1 python experiments/setup_data.py
 | e3_solvers.py `30 10 8,10,15 long 4` | e3_long.json | Longer runs |
 | e3d_equal.py | e3d_equal.json | Comparison with equal sample counts |
 | setup_data.py | sf.pkl, si.pkl (not included; rebuilt from raw data) | All simulations |
+| fig_inputs.py | fig_inputs.json | Inputs of the fleet figure, extracted from the two files above |
 | pol.py, des.py, lib.py | (modules) policies, simulator, exact models | All simulations |
 | e6.py `tune <city> 4` | e6_tune_<city>.json | Parameter selection on 2022 |
 | e6b.py `main|dep|fleet|lhs|epoch <city> 4` | e6_<mode>_<city>.json | Outcomes, control, fleet, uncertainty, interval |

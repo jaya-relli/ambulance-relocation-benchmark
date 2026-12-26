@@ -6,9 +6,9 @@ Usage (any working directory):
     options: --data DIR (default: this folder)  --out DIR (default: figures)
 
 Every plotted value is read from a JSON/CSV file. The observed response times used for the 10% validation
-criterion are recomputed from the `real` array in sf.pkl/si.pkl. A figure whose input is missing is skipped.
+criterion come from fig_inputs.json, written by fig_inputs.py. A figure whose input is missing is skipped.
 """
-import argparse, json, os, pickle, sys
+import argparse, json, os, sys
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 import numpy as np, pandas as pd
 import matplotlib; matplotlib.use('Agg')
@@ -89,14 +89,13 @@ def wilson(k, n, z=1.959964):
 
 def observed(c):
     """observed mean and 90th percentile response time (min), full precision"""
-    with open(path(c + '.pkl'), 'rb') as f: r = np.asarray(pickle.load(f)['real'], float)
-    r = r[(r > 0) & (r < 120)]
-    return r.mean(), np.percentile(r, 90)
+    d = load('fig_inputs.json')[c]; return d['observed_mean'], d['observed_p90']
 
 def eff(r, arm): return (r['static']['mean'] - r[arm]['mean'])/r['static']['mean']*100
 
 def instance(c):
-    with open(path(c + '.pkl'), 'rb') as f: return pickle.load(f)
+    d = load('fig_inputs.json')[c]
+    return dict(fleet=d['fleet'], share=np.array(d['share']), inc=np.array(d['inc']), demand168=np.array([d['has_demand']]))
 
 def saturated(S, U, K=3):
     """True if every zone with demand has at least K home units (same unit allocation as des.fleet)"""
