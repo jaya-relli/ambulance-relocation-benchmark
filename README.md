@@ -57,3 +57,4 @@ and a travel cost for staying in place. Its conclusions should not be used.
 
 Code: MIT (`LICENSE`). Data: terms of the original publishers, including share-alike for files derived from
 OpenStreetMap (`DATA_LICENSES.md`). Citation details are in `CITATION.cff`.
+Version 2.0.0 is archived at https://doi.org/10.5281/zenodo.25645571.
