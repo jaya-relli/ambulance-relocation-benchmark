@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: >-
+  Code and results: An Exact QUBO Formulation and Classical
+  Benchmark for Dynamic Ambulance Relocation
+message: If you use this software or data, please cite it as below.
+type: software
+authors:
+  - given-names: Jaya Krishna
+    family-names: Relli
+    affiliation: >-
+      Department of Computer Science and Systems Engineering,
+      Andhra University
+  - given-names: Venkata Ramana
+    family-names: Kondapalli
+    affiliation: >-
+      Department of Computer Science and Systems Engineering,
+      Andhra University
+version: 2.0.0
+license: MIT

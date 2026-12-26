@@ -1,0 +1,2 @@
+interval,n,mean_min,median_min,p90_min,best_dist,best_params,aic
+dispatch_delay_min,349331,3.3378102239232517,2.4,5.533333333333333,lognorm,"[0.8749298598145254, 0.0, 2.196652437644838]",207232.15594288372

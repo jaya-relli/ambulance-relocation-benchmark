@@ -1,0 +1,12 @@
+2022 observed {'mean': 13.65, 'p50': 11.4, 'p90': 23.8, 'urg': 10.39, 'nor': 17.05, 'urg90': 16.5, 'le8u': 43.12, 'le10u': 63.3}
+   business as usual {'mean': 14.5, 'p50': 12.29, 'p90': 25.23, 'urg': 11.15, 'nor': 18.0, 'urg90': 18.4, 'le8u': 36.17, 'le10u': 54.33} wait 0.02
+     neighbourhoods 38 corr 0.42 mean abs err % 8.1 | hours corr 0.75 mean abs err % 7.2
+   same places, closest unit sent {'mean': 13.29, 'p50': 11.24, 'p90': 23.08, 'urg': 10.1, 'nor': 16.62, 'urg90': 16.53, 'le8u': 44.49, 'le10u': 62.43} wait 0.01
+   posts by demand, same choice {'mean': 12.9, 'p50': 10.73, 'p90': 23.02, 'urg': 9.76, 'nor': 16.19, 'urg90': 16.83, 'le8u': 49.49, 'le10u': 65.28} wait 0.01
+   posts by demand, closest {'mean': 11.05, 'p50': 9.11, 'p90': 19.62, 'urg': 8.18, 'nor': 14.05, 'urg90': 13.93, 'le8u': 63.62, 'le10u': 77.01} wait 0.01
+2023 observed {'mean': 13.02, 'p50': 10.72, 'p90': 22.77, 'urg': 10.1, 'nor': 16.69, 'urg90': 15.52, 'le8u': 45.07, 'le10u': 66.46}
+   business as usual {'mean': 14.02, 'p50': 11.9, 'p90': 24.3, 'urg': 11.09, 'nor': 17.71, 'urg90': 18.22, 'le8u': 36.6, 'le10u': 54.49} wait 0.0
+     neighbourhoods 38 corr 0.68 mean abs err % 8.7 | hours corr 0.43 mean abs err % 8.6
+   same places, closest unit sent {'mean': 12.81, 'p50': 10.86, 'p90': 22.13, 'urg': 10.0, 'nor': 16.33, 'urg90': 16.18, 'le8u': 44.86, 'le10u': 63.38} wait 0.0
+   posts by demand, same choice {'mean': 12.35, 'p50': 10.28, 'p90': 22.16, 'urg': 9.57, 'nor': 15.85, 'urg90': 16.35, 'le8u': 50.92, 'le10u': 66.49} wait 0.0
+   posts by demand, closest {'mean': 10.39, 'p50': 8.58, 'p90': 18.45, 'urg': 7.88, 'nor': 13.54, 'urg90': 13.16, 'le8u': 66.51, 'le10u': 79.46} wait 0.0

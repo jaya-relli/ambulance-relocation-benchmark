@@ -1,0 +1,2 @@
+0.45 {'closest': 12.81, 'estimated choice': 14.04}
+0.54 {'closest': 13.25, 'estimated choice': 14.53}

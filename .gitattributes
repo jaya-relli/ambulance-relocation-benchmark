@@ -1,0 +1,17 @@
+# Normalize line endings so diffs are not polluted by CRLF/LF churn
+* text=auto eol=lf
+
+# Binary / large assets - never munge
+*.png    binary
+*.parquet binary
+*.pdf    binary
+*.zip    binary
+*.pfb    binary
+*.tfm    binary
+*.eps    binary
+
+# Treat these as text but do not diff them inline
+*.graphml -diff
+*.bst     linguist-vendored
+*.cls     linguist-vendored
+*.sty     linguist-vendored

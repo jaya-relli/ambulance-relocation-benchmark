@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/raw/
+cache/
+experiments/*.pkl
+experiments/*.npz
+experiments/*.dll
+experiments/tables/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

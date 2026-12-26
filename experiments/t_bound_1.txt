@@ -1,0 +1,8 @@
+paper  R 2 instances 100 sets 29350 worst violation 1.6e-14 max error median 0.0 S_Q optimal % 100.0 worse than staying % 0.0
+paper  R 3 instances 100 sets 186350 worst violation 1.6e-14 max error median 2.83 S_Q optimal % 24.0 worse than staying % 16.0
+paper  R 4 instances 100 sets 719100 worst violation 1.6e-14 max error median 6.57 S_Q optimal % 8.0 worse than staying % 33.0
+paper  R 5 instances 100 sets 1707800 worst violation 1.6e-14 max error median 9.58 S_Q optimal % 8.0 worse than staying % 32.0
+varied R 2 instances 100 sets 29350 worst violation 1.3e-14 max error median 0.0 S_Q optimal % 100.0 worse than staying % 0.0
+varied R 3 instances 100 sets 186350 worst violation 1.3e-14 max error median 1.46 S_Q optimal % 49.0 worse than staying % 17.0
+varied R 4 instances 100 sets 719100 worst violation 1.3e-14 max error median 2.96 S_Q optimal % 42.0 worse than staying % 24.0
+varied R 5 instances 100 sets 1707800 worst violation 1.3e-14 max error median 4.06 S_Q optimal % 39.0 worse than staying % 28.0

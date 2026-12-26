@@ -1,0 +1,5 @@
+4 P0/PR 0.056 PC/PR 0.752 milp max 0.041
+6 P0/PR 0.094 PC/PR 0.619 milp max 0.039
+8 P0/PR 0.084 PC/PR 0.573 milp max 0.05
+10 P0/PR 0.096 PC/PR 0.506 milp max 0.045
+15 P0/PR 0.089 PC/PR 0.393 milp max 0.106

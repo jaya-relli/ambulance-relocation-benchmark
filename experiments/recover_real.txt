@@ -1,0 +1,9 @@
+trips 3681 residual log: median 0.058 mean 0.082 sd 0.679 robust sd 0.549
+selected (0.4, 0.65)
+estimated TV 0.504 corr within 4 min 0.892
+calls as proxy TV 0.089 corr within 4 min 0.996
+top true [('S3', np.float64(0.325)), ('S36', np.float64(0.157)), ('S8', np.float64(0.086)), ('S7', np.float64(0.051)), ('S4', np.float64(0.035)), ('S21', np.float64(0.034)), ('S28', np.float64(0.031)), ('S38', np.float64(0.03))]
+top est [('S36', np.float64(0.111)), ('S1', np.float64(0.096)), ('S7', np.float64(0.08)), ('S3', np.float64(0.076)), ('S24', np.float64(0.053)), ('S2', np.float64(0.045)), ('S11', np.float64(0.042)), ('S49', np.float64(0.039))]
+mean free-flow distance to calls: true 5.94 estimated 6.18 calls 6.15
+S51 true/est 0.001 0.008
+idle units (2021-22 estimate): distance 7.29 uniform over stations 7.84

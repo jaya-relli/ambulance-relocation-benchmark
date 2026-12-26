@@ -1,0 +1,4 @@
+years 2021 2022 TV 0.159 corr within 4 min 0.961
+years 2022 2023 TV 0.108 corr within 4 min 0.99
+years 2021 2023 TV 0.13 corr within 4 min 0.973
+demand vs 2022 TV 0.716 corr 0.333
